@@ -7,7 +7,7 @@ A [Szotasz/claude-mods](https://github.com/Szotasz/claude-mods) (Szota Szabolcs)
 ## Telepítés
 
 ```
-claude plugin marketplace add dankaszi/claude-mods
+claude plugin marketplace add dankailaszlo/claude-mods
 claude plugin install usage-band@claude-mods
 claude plugin install usage-header@claude-mods
 claude plugin install project-pane@claude-mods
